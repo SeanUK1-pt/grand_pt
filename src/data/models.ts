@@ -564,8 +564,18 @@ export const models: Model[] = [
       en: "Small enough to run as a tender, capable enough to stand alone. The compact pocket cruiser that punches well above its size.",
       pt: "Pequeno o suficiente para funcionar como tender, capaz o suficiente para ser independente. O pocket cruiser compacto que supera em muito o seu tamanho.",
     },
-    image: "/images/boats/g500/detail-9.jpg",
-    gallery: ["/images/boats/g500/detail-6.jpg", "/images/boats/g500/detail-11.jpg", "/images/boats/g500/detail-13.jpg"],
+    image: "/images/boats/g500/detail-13.jpg",
+    gallery: [
+      // Engine-brand note: shots with a legible non-Yamaha outboard (detail-9/10/11/14) are
+      // intentionally not used; replace with Yamaha-powered G500 photography when supplied.
+      "/images/boats/g500/detail-12.jpg",
+      "/images/boats/g500/detail-6.jpg",
+      "/images/boats/g500/detail-3.jpg",
+      "/images/boats/g500/detail-7.jpg",
+      "/images/boats/g500/detail-8.jpg",
+      "/images/boats/g500/detail-5.jpg",
+      "/images/boats/g500/detail-4.jpg",
+    ],
     href: "/ranges/golden-line/g500/",
     priceFrom: 28159,
     priceLabel: MIN_PACKAGE_PRICE_LABEL,
