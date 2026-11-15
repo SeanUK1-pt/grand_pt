@@ -1082,8 +1082,21 @@ export const models: Model[] = [
     },
     image: "/images/boats/g980/hero-beach-aerial.jpg",
     gallery: [
-      "/images/boats/g980/detail-stern.jpg",
+      // Photo shoot, Gold Coast (Yamaha-powered boat) — best frames first.
+      "/images/boats/g980/gc-33.jpg",
+      "/images/boats/g980/gc-15.jpg",
+      "/images/boats/g980/gc-27.jpg",
+      "/images/boats/g980/gc-23.jpg",
+      "/images/boats/g980/gc-31.jpg",
+      "/images/boats/g980/gc-6.jpg",
+      "/images/boats/g980/gc-9.jpg",
+      "/images/boats/g980/bow-lounge.jpg",
+      "/images/boats/g980/engines.jpg",
+      "/images/boats/g980/gc-36.jpg",
+      "/images/boats/g980/gc-26.jpg",
+      "/images/boats/g980/teak-logo.jpg",
       "/images/boats/g980/detail-beach-portrait.jpg",
+      // Showroom / studio set
       "/images/boats/g980/detail-9.jpg",
       "/images/boats/g980/detail-16.jpg",
       "/images/boats/g980/detail-2.png",
