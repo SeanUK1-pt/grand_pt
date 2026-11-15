@@ -1157,6 +1157,7 @@ export const models: Model[] = [
     optionalEquipment: [
       { en: "Black powder coated stainless steel", pt: "Aço inoxidável com revestimento em pó preto" },
       { en: "SeaDek soft anti-skid flooring", pt: "Piso antiderrapante SeaDek" },
+      { en: "Flexiteek decking, as an alternative to SeaDek (price on request)", pt: "Piso Flexiteek, como alternativa ao SeaDek (preço sob consulta)" },
       { en: "Waterski & navigation roll bar", pt: "Roll bar de ski aquático e navegação" },
       { en: "Bow railings, on-tube installation", pt: "Guarda-corpos de proa, instalados no tubo" },
       { en: "Premium steering wheel", pt: "Volante premium" },

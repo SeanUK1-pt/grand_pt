@@ -31,3 +31,40 @@ export const ourStory: {
     },
   ],
 };
+
+// Grand's 25th anniversary (2026). Facts and the quote are from Grand's
+// anniversary press release (November 2026), shared with partners for local
+// use; Portuguese is our translation.
+export const anniversary = {
+  eyebrow: { en: "2001 – 2026", pt: "2001 – 2026" } satisfies LocalizedText,
+  heading: { en: "Grand turns 25", pt: "A Grand faz 25 anos" } satisfies LocalizedText,
+  imageAlt: {
+    en: "Grand Boats 25 years, 2001 to 2026 — a Grand RIB cutting through open water",
+    pt: "Grand Boats 25 anos, 2001 a 2026 — um RIB Grand a cortar o mar aberto",
+  } satisfies LocalizedText,
+  paragraphs: [
+    {
+      en: "Grand began in 2001 building small inflatables in Ukraine. It has since grown into a manufacturer of fibreglass RIBs, with its Golden Line, Silver Line and Drive Line ranges, and has built more than 30,000 boats for owners in over 40 countries.",
+      pt: "A Grand começou em 2001 a construir pequenos botes insufláveis na Ucrânia. Desde então tornou-se fabricante de RIBs em fibra de vidro, com as gamas Golden Line, Silver Line e Drive Line, e já construiu mais de 30 000 embarcações para proprietários em mais de 40 países.",
+    },
+    {
+      en: "In its anniversary year Grand continues to build and develop in Ukraine, and has introduced its largest boat yet: the 10-metre G980, with a cabin for overnight stays.",
+      pt: "No ano do aniversário, a Grand continua a construir e a desenvolver na Ucrânia e apresentou a sua maior embarcação até hoje: o G980, com 10 metros e uma cabina para pernoitar.",
+    },
+  ] satisfies LocalizedText[],
+  stats: [
+    { value: "2001", label: { en: "Founded", pt: "Fundada em" } },
+    { value: "30,000+", valuePt: "30 000+", label: { en: "boats built", pt: "embarcações construídas" } },
+    { value: "40+", label: { en: "countries", pt: "países" } },
+    { value: "4", label: { en: "continents", pt: "continentes" } },
+  ] as { value: string; valuePt?: string; label: LocalizedText }[],
+  quote: {
+    text: {
+      en: "We started building boats in Ukraine in 2001. Twenty-five years later, our boats are on the water from Norway to Australia, and the G980 is the most ambitious boat we have built.",
+      pt: "Começámos a construir barcos na Ucrânia em 2001. Vinte e cinco anos depois, os nossos barcos estão na água da Noruega à Austrália, e o G980 é a embarcação mais ambiciosa que já construímos.",
+    } satisfies LocalizedText,
+    by: "Dmitry Borodin",
+    role: { en: "Commercial Director, Grand Boats", pt: "Diretor Comercial, Grand Boats" } satisfies LocalizedText,
+  },
+  g980Link: { en: "Discover the G980 →", pt: "Conheça o G980 →" } satisfies LocalizedText,
+};
