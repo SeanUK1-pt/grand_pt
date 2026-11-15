@@ -28,7 +28,7 @@ export const homeHeroSlides: HomeHeroSlide[] = [
   {
     modelName: "G750",
     moodLine: { en: "Open water, every weekend.", pt: "Mar aberto, todos os fins de semana." },
-    image: "/images/boats/g750/detail-11.jpg",
+    image: "/images/boats/g750/hero-gold-coast.jpg",
     range: "golden",
     href: "/ranges/golden-line/g750/",
   },
