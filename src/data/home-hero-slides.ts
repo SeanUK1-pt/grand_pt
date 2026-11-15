@@ -42,7 +42,7 @@ export const homeHeroSlides: HomeHeroSlide[] = [
   {
     modelName: "G980",
     moodLine: { en: "The largest Grand ever built.", pt: "O maior Grand alguma vez construído." },
-    image: "/images/boats/g980/detail-9.jpg",
+    image: "/images/boats/g980/hero-beach-aerial.jpg",
     range: "golden",
     href: "/ranges/golden-line/g980/",
   },
