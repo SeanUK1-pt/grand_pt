@@ -4,6 +4,7 @@ import RangeTiles from "@/components/RangeTiles";
 import ConfiguratorPromo from "@/components/ConfiguratorPromo";
 import YamahaPartner from "@/components/YamahaPartner";
 import BrandStrip from "@/components/BrandStrip";
+import AnniversaryFeature from "@/components/AnniversaryFeature";
 import { homeHeroSlides } from "@/data/home-hero-slides";
 import { routing } from "@/i18n/routing";
 import { resolveText } from "@/data/localized-text";
@@ -63,6 +64,7 @@ export default async function Home({ params }: Props) {
     <>
       <HomeHero slides={resolvedSlides} labels={heroLabels} />
       <RangeTiles />
+      <AnniversaryFeature />
       <ConfiguratorPromo />
       <BrandStrip />
       <YamahaPartner />

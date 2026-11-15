@@ -45,7 +45,7 @@ export const anniversary = {
   paragraphs: [
     {
       en: "Grand began in 2001 building small inflatables in Ukraine. It has since grown into a manufacturer of fibreglass RIBs, with its Golden Line, Silver Line and Drive Line ranges, and has built more than 30,000 boats for owners in over 40 countries.",
-      pt: "A Grand começou em 2001 a construir pequenos botes insufláveis na Ucrânia. Desde então tornou-se fabricante de RIBs em fibra de vidro, com as gamas Golden Line, Silver Line e Drive Line, e já construiu mais de 30 000 embarcações para proprietários em mais de 40 países.",
+      pt: "A Grand começou em 2001 a construir pequenos botes insufláveis na Ucrânia. Desde então tornou-se fabricante de RIBs em fibra de vidro, com as gamas Golden Line, Silver Line e Drive Line, e já construiu mais de 30 000 embarcações para proprietários em mais de 40 países.",
     },
     {
       en: "In its anniversary year Grand continues to build and develop in Ukraine, and has introduced its largest boat yet: the 10-metre G980, with a cabin for overnight stays.",
@@ -54,7 +54,7 @@ export const anniversary = {
   ] satisfies LocalizedText[],
   stats: [
     { value: "2001", label: { en: "Founded", pt: "Fundada em" } },
-    { value: "30,000+", valuePt: "30 000+", label: { en: "boats built", pt: "embarcações construídas" } },
+    { value: "30,000+", valuePt: "30 000+", label: { en: "boats built", pt: "embarcações construídas" } },
     { value: "40+", label: { en: "countries", pt: "países" } },
     { value: "4", label: { en: "continents", pt: "continentes" } },
   ] as { value: string; valuePt?: string; label: LocalizedText }[],
@@ -67,4 +67,10 @@ export const anniversary = {
     role: { en: "Commercial Director, Grand Boats", pt: "Diretor Comercial, Grand Boats" } satisfies LocalizedText,
   },
   g980Link: { en: "Discover the G980 →", pt: "Conheça o G980 →" } satisfies LocalizedText,
+  // Short version for the home page.
+  homeSummary: {
+    en: "Since 2001 Grand has built more than 30,000 boats for owners in over 40 countries. In its anniversary year it has launched its largest yet: the 10-metre G980.",
+    pt: "Desde 2001, a Grand construiu mais de 30 000 embarcações para proprietários em mais de 40 países. No ano do aniversário, lançou a maior de sempre: o G980, com 10 metros.",
+  } satisfies LocalizedText,
+  homeCta: { en: "Read our story", pt: "Ler a nossa história" } satisfies LocalizedText,
 };
