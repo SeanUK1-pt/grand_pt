@@ -35,7 +35,7 @@ export const homeHeroSlides: HomeHeroSlide[] = [
   {
     modelName: "G850",
     moodLine: { en: "Further than the horizon.", pt: "Mais longe do que o horizonte." },
-    image: "/images/boats/g850/detail-20.jpg",
+    image: "/images/boats/g850/hero-gold-coast.jpg",
     range: "golden",
     href: "/ranges/golden-line/g850/",
   },
