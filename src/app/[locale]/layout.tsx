@@ -5,6 +5,9 @@ import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import Script from "next/script";
+import Analytics from "@/components/Analytics";
+import { CONSENT_DEFAULT_SNIPPET } from "@/lib/analytics";
 import { routing } from "@/i18n/routing";
 import { SITE_URL, SITE_NAME, DEFAULT_OG_IMAGE } from "@/lib/seo";
 import "./globals.css";
@@ -117,6 +120,10 @@ export default async function RootLayout({ children, params }: Props) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        {/* Consent Mode v2 defaults (all denied). Runs before any tag, loads nothing. */}
+        <Script id="consent-default" strategy="beforeInteractive">
+          {CONSENT_DEFAULT_SNIPPET}
+        </Script>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
@@ -125,6 +132,7 @@ export default async function RootLayout({ children, params }: Props) {
           <Nav />
           <main className="flex-1">{children}</main>
           <Footer />
+          <Analytics />
         </NextIntlClientProvider>
       </body>
     </html>

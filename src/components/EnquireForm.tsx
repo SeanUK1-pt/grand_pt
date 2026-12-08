@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useEffect, useRef } from "react";
 import { useFormStatus } from "react-dom";
 import { useTranslations } from "next-intl";
 import type { RangeAccent } from "@/data/ranges";
@@ -9,6 +9,7 @@ import {
   type EnquiryActionState,
 } from "@/lib/actions/submitEnquiry";
 import SpamTraps from "@/components/SpamTraps";
+import { boatParams, track } from "@/lib/analytics";
 import { translateColourChoice, translateConfigurator } from "@/data/configurator-i18n";
 
 type EnquireFormProps = {
@@ -85,6 +86,16 @@ export default function EnquireForm({
     locale,
   });
   const [state, formAction] = useActionState(boundAction, initialState);
+
+  // generate_lead: only once the server confirms a real delivery (never on
+  // click), and only once per submission. No form contents are sent.
+  const leadSent = useRef(false);
+  useEffect(() => {
+    if (state.status === "success" && state.delivered && !leadSent.current) {
+      leadSent.current = true;
+      track("generate_lead", { form_name: "enquiry", ...boatParams() });
+    }
+  }, [state]);
 
   const heading = layoutName ? `${modelName} — ${layoutName}` : modelName;
 

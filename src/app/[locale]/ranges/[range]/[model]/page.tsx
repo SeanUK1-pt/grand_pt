@@ -11,6 +11,7 @@ import HeroImage from "@/components/HeroImage";
 import PhotoLightboxProvider from "@/components/PhotoLightbox";
 import LayoutTiles from "@/components/LayoutTiles";
 import ModelCard from "@/components/ModelCard";
+import TrackPage from "@/components/TrackPage";
 import { getRangeBySlug } from "@/data/ranges";
 import { models, getModelBySlug, getModelsByRange } from "@/data/models";
 import { resolveText } from "@/data/localized-text";
@@ -180,6 +181,11 @@ export default async function ModelPage({ params }: Props) {
 
   return (
     <PhotoLightboxProvider>
+      <TrackPage
+        model={model.name}
+        condition="new"
+        viewItem={{ itemName: model.name, itemBrand: "grand", itemCategory: range.name }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}

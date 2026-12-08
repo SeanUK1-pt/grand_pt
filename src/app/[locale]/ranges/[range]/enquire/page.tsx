@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import EnquireForm from "@/components/EnquireForm";
+import TrackPage from "@/components/TrackPage";
 import { decodeBuilderLink } from "@/lib/decodeBuilderLink";
 import { ranges, getRangeBySlug } from "@/data/ranges";
 import { getModelBySlug } from "@/data/models";
@@ -49,6 +50,7 @@ export default async function EnquirePage({ params, searchParams }: Props) {
 
   return (
     <div className="bg-surface-muted py-24">
+      <TrackPage model={model?.name} condition="new" />
       <div className="mx-auto max-w-2xl px-6">
         <EnquireForm
           range={range.accent}

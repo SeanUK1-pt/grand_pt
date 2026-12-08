@@ -45,7 +45,7 @@ beforeEach(() => {
 describe("submitContactAction", () => {
   it("emails and forwards a contact message to the ABG tracker", async () => {
     const res = await submitContactAction("pt", { status: "idle" }, form());
-    expect(res).toEqual({ status: "success" });
+    expect(res).toEqual({ status: "success", delivered: true });
     expect(sendMail).toHaveBeenCalledTimes(1);
     expect(forwardEnquiryToAbg).toHaveBeenCalledWith(
       expect.objectContaining({

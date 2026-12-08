@@ -55,7 +55,7 @@ beforeEach(() => {
 
 describe("submitEnquiryAction spam protection", () => {
   it("delivers and forwards a legitimate enquiry", async () => {
-    expect(await submit(form())).toEqual({ status: "success" });
+    expect(await submit(form())).toEqual({ status: "success", delivered: true });
     expect(sendMail).toHaveBeenCalledTimes(1);
     expect(forwardEnquiryToAbg).toHaveBeenCalledTimes(1);
   });
@@ -63,7 +63,7 @@ describe("submitEnquiryAction spam protection", () => {
   it("includes configurator colour choices in the email and the tracker forward", async () => {
     const colours = ["Tube | Tube Color: Ice White", "Fiberglass | Gelcoat: White"];
     const res = await submitEnquiryAction({ ...context, colours }, { status: "idle" }, form());
-    expect(res).toEqual({ status: "success" });
+    expect(res).toEqual({ status: "success", delivered: true });
     expect(sendMail.mock.calls[0][0].html).toContain("Tube | Tube Color: Ice White; Fiberglass | Gelcoat: White");
     expect(forwardEnquiryToAbg).toHaveBeenCalledWith(expect.objectContaining({ colours }));
   });
@@ -95,6 +95,7 @@ describe("submitEnquiryAction spam protection", () => {
     for (let i = 0; i < 5; i++) {
       expect(await submit(form({ email: `u${i}@example.com`, notes: `n${i}` }))).toEqual({
         status: "success",
+        delivered: true,
       });
     }
     const blocked = await submit(form({ email: "u9@example.com", notes: "n9" }));
@@ -102,7 +103,7 @@ describe("submitEnquiryAction spam protection", () => {
     expect(sendMail).toHaveBeenCalledTimes(5);
 
     requestHeaders = { "x-forwarded-for": "198.51.100.9" };
-    expect(await submit(form({ email: "other@example.com" }))).toEqual({ status: "success" });
+    expect(await submit(form({ email: "other@example.com" }))).toEqual({ status: "success", delivered: true });
   });
 
   it("does not rate-limit when no client IP is available", async () => {
@@ -110,6 +111,7 @@ describe("submitEnquiryAction spam protection", () => {
     for (let i = 0; i < 8; i++) {
       expect(await submit(form({ email: `u${i}@example.com`, notes: `n${i}` }))).toEqual({
         status: "success",
+        delivered: true,
       });
     }
     expect(sendMail).toHaveBeenCalledTimes(8);
@@ -126,7 +128,7 @@ describe("submitEnquiryAction spam protection", () => {
 
       // Same enquiry again with a valid token: must not be dropped as a duplicate.
       success = true;
-      expect(await submit(fd())).toEqual({ status: "success" });
+      expect(await submit(fd())).toEqual({ status: "success", delivered: true });
       expect(sendMail).toHaveBeenCalledTimes(1);
 
       // A missing token fails once a secret is configured.

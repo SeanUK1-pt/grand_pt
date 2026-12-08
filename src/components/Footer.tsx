@@ -1,6 +1,7 @@
 import { Link } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 import { navLinks } from "@/data/nav-links";
+import CookieSettingsButton from "@/components/CookieSettingsButton";
 
 // First 3 entries are the range links, last 2 are company links — same
 // grouping as before, now derived from the shared navLinks list instead of
@@ -50,7 +51,11 @@ export default async function Footer() {
           </div>
         </div>
         <div className="mt-10 flex flex-col gap-3 border-t border-ink-line pt-6 text-caption sm:flex-row sm:items-center sm:justify-between">
-          <p>{tf("copyright", { year: new Date().getFullYear() })}</p>
+          <p>
+            {tf("copyright", { year: new Date().getFullYear() })}
+            {" · "}
+            <CookieSettingsButton />
+          </p>
           <p>
             {tf("groupHeading")}{" "}
             <a

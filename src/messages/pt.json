@@ -164,5 +164,13 @@
     "metaIndexTitle": "Configurador 3D de Barcos — RIBs Grand",
     "fullscreen": "Ecrã inteiro",
     "exitFullscreen": "Sair do ecrã inteiro"
+  },
+  "consent": {
+    "label": "Preferências de cookies",
+    "message": "Utilizamos cookies para medir como o nosso site é utilizado e que anúncios funcionam. Nada é recolhido a menos que aceite.",
+    "accept": "Aceitar",
+    "decline": "Recusar",
+    "privacy": "Política de privacidade",
+    "settings": "Definições de cookies"
   }
 }

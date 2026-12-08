@@ -8,6 +8,8 @@ import { screenSubmission } from "@/lib/spamScreen";
 export type EnquiryActionState = {
   status: "idle" | "success" | "error";
   message?: string;
+  /** True only when a real enquiry was emailed (not for bot-dropped fake successes), so analytics can count a lead. */
+  delivered?: true;
 };
 
 export type EnquiryContext = {
@@ -127,5 +129,5 @@ export async function submitEnquiryAction(
     sourceUrl: referer && /^https?:\/\//.test(referer) ? referer : null,
   });
 
-  return { status: "success" };
+  return { status: "success", delivered: true };
 }

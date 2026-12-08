@@ -1,9 +1,10 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useEffect, useRef } from "react";
 import { useFormStatus } from "react-dom";
 import { useLocale, useTranslations } from "next-intl";
 import SpamTraps from "@/components/SpamTraps";
+import { boatParams, track } from "@/lib/analytics";
 import {
   submitContactAction,
   type ContactActionState,
@@ -30,6 +31,16 @@ export default function ContactForm() {
   const t = useTranslations("contact");
   const locale = useLocale();
   const [state, formAction] = useActionState(submitContactAction.bind(null, locale), initialState);
+
+  // generate_lead: only once the server confirms a real delivery (never on
+  // click), and only once per submission. No form contents are sent.
+  const leadSent = useRef(false);
+  useEffect(() => {
+    if (state.status === "success" && state.delivered && !leadSent.current) {
+      leadSent.current = true;
+      track("generate_lead", { form_name: "contact", ...boatParams() });
+    }
+  }, [state]);
 
   if (state.status === "success") {
     return (
