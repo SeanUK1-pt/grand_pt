@@ -13,8 +13,7 @@ const rangeLabel: Record<Model["range"], string> = { golden: "Golden Line", silv
 export async function generateMetadata({ params }: Props) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "configurator" });
-  // Unlisted page: reachable by direct link only and kept out of search results.
-  return { title: t("metaIndexTitle"), robots: { index: false, follow: false } };
+  return { title: t("metaIndexTitle") };
 }
 
 export default async function ConfiguratorIndexPage({ params }: Props) {

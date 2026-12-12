@@ -24,14 +24,14 @@ export default async function Nav() {
         </Link>
 
         {/* Desktop links */}
-        <div className="hidden items-center gap-6 md:flex">
+        <div className="hidden items-center gap-6 xl:flex">
           <nav aria-label={tc("mainNav")}>
             <ul className="flex items-center gap-6">
               {navLinks.map(({ key, href }) => (
                 <li key={href}>
                   <Link
                     href={href}
-                    className="text-body-sm font-medium text-ink-text-muted transition-colors hover:text-ink-text"
+                    className="whitespace-nowrap text-body-sm font-medium text-ink-text-muted transition-colors hover:text-ink-text"
                   >
                     {t(key)}
                   </Link>

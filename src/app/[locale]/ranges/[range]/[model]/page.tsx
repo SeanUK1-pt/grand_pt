@@ -19,6 +19,7 @@ import { translatePriceLabel, translatePriceFootnote, MIN_PACKAGE_PRICE_LABEL, H
 import { buildAlternates, buildOpenGraph, SITE_URL } from "@/lib/seo";
 import type { Range } from "@/data/ranges";
 import Image from "next/image";
+import { variantsForModel } from "@/lib/configurator/variants";
 
 type Props = {
   params: Promise<{ locale: string; range: string; model: string }>;
@@ -60,11 +61,13 @@ export default async function ModelPage({ params }: Props) {
   const t = await getTranslations({ locale, namespace: "modelPage" });
   const tLayout = await getTranslations({ locale, namespace: "layoutTiles" });
   const tc = await getTranslations("common");
+  const tcfg = await getTranslations({ locale, namespace: "configurator" });
 
   // Validate both slugs and that the model belongs to the stated range
   const range = getRangeBySlug(rangeSlug as Range["slug"]);
   const model = getModelBySlug(modelSlug);
   if (!range || !model || model.rangeSlug !== rangeSlug) notFound();
+  const configuratorVariant = variantsForModel(model.slug)[0];
 
   const relatedModels = getModelsByRange(range.slug).filter(
     (m) => m.slug !== model.slug
@@ -272,6 +275,14 @@ export default async function ModelPage({ params }: Props) {
             >
               {t("enquireAboutModel", { name: model.name })}
             </Link>
+            {configuratorVariant && (
+              <Link
+                href={`/configurator/${configuratorVariant.key}/`}
+                className="ml-3 inline-flex items-center rounded-md border border-ink-line px-6 py-3 text-body-sm font-semibold text-ink-text transition-colors hover:bg-ink-line/40"
+              >
+                {tcfg("configure")}
+              </Link>
+            )}
           </div>
         </div>
       </section>

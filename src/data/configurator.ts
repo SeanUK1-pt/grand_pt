@@ -18,8 +18,8 @@ export const configuratorPromo = {
     pt: "Configure o seu Grand, em 3D",
   } satisfies LocalizedText,
   body: {
-    en: "Choose your layout, colours and equipment, and see every change in real time on Grand's own 3D Configurator. Select Portugal as your dealer and your configuration comes straight to us.",
-    pt: "Escolha o layout, as cores e o equipamento, e veja cada alteração em tempo real no Configurador 3D da Grand. Selecione Portugal como o seu representante e a sua configuração chega diretamente até nós.",
+    en: "Choose your colours and equipment and see every change in real time on Grand's own 3D model. When you're happy with it, send us the configuration and we'll take it from there.",
+    pt: "Escolha as cores e o equipamento e veja cada alteração em tempo real no modelo 3D da Grand. Quando estiver satisfeito, envie-nos a configuração e tratamos do resto.",
   } satisfies LocalizedText,
   cta: {
     en: "Open the 3D Configurator →",

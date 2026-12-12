@@ -28,7 +28,7 @@ export default function NavMobile() {
         aria-expanded={open}
         aria-controls="mobile-menu"
         onClick={() => setOpen((v) => !v)}
-        className="relative z-10 flex h-8 w-8 flex-col items-center justify-center gap-1.5 md:hidden"
+        className="relative z-10 flex h-8 w-8 flex-col items-center justify-center gap-1.5 xl:hidden"
       >
         <span className={`block h-0.5 w-5 bg-ink-text transition-all duration-200 ${open ? "translate-y-2 rotate-45" : ""}`} />
         <span className={`block h-0.5 w-5 bg-ink-text transition-all duration-200 ${open ? "opacity-0" : ""}`} />
@@ -40,7 +40,7 @@ export default function NavMobile() {
       {open && (
         <div
           id="mobile-menu"
-          className="absolute inset-x-0 top-full min-h-screen bg-ink px-6 py-8 md:hidden"
+          className="absolute inset-x-0 top-full min-h-screen bg-ink px-6 py-8 xl:hidden"
         >
           <nav aria-label={tc("mobileNav")}>
             <ul className="flex flex-col gap-1">

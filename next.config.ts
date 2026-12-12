@@ -16,13 +16,6 @@ const nextConfig: NextConfig = {
           { key: "X-Robots-Tag", value: "noindex, nofollow" },
         ],
       },
-      // The configurator is unlisted for now. A header (rather than a
-      // robots.txt entry, which would advertise the path) keeps it out of search.
-      {
-        source: "/:locale/configurator/:path*",
-        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
-      },
-      { source: "/:locale/configurator", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
     ];
   },
   images: {
