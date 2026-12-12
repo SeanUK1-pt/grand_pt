@@ -51,16 +51,16 @@ export const ranges: Range[] = [
     accent: "drive",
     name: "Drive Line",
     tagline: {
-      en: "Fastest performance hulls — the loudest of the three.",
-      pt: "Os cascos de performance mais rápidos — os mais expressivos dos três.",
+      en: "A fast, durable hull with a deck that can be laid out many ways.",
+      pt: "Um casco rápido e resistente, com um convés que pode ser organizado de muitas formas.",
     },
     voiceLine: {
       en: "Deep-V, raised tube, no apology.",
       pt: "Deep-V, tubo elevado, sem desculpas.",
     },
     philosophy: {
-      en: "The Drive Line is Grand's most practical range — cleverly laid out, honestly priced, built for people who use their boats rather than admire them. The three D600 layouts cover different use cases on the same proven deep-V hull: the Active and Drive configurations are straightforward and capable, while the Lux brings a genuine lifestyle element without losing the performance underneath. The D950 is in a different category — a commercial-grade hull used by professionals, with the build quality and payload capacity to match.",
-      pt: "A Drive Line é a gama mais prática da Grand — bem concebida, com preço honesto, construída para quem usa os seus barcos em vez de os admirar. Os três layouts do D600 cobrem diferentes utilizações no mesmo casco deep-V comprovado: as configurações Active e Drive são diretas e capazes, enquanto o Lux traz um elemento lifestyle genuíno sem perder a performance por baixo. O D950 está numa categoria diferente — um casco de grau comercial usado por profissionais, com a qualidade de construção e capacidade de carga correspondentes.",
+      en: "The Drive Line is built around a fast, high-performance deep-V hull with an extra-durable work-boat build and a deck that can be configured in many ways. It is used for recreation, for support and patrol work, and for commercial service. The D600 comes in three layouts — Active, Drive and Lux — with a choice of seats and console positions on each. The D950 is the larger boat: a 9.5 m commercial-built hull with a two-stepped deep-V, adjustable for exploring, diving, fishing and service use.",
+      pt: "A Drive Line assenta num casco deep-V rápido e de alto desempenho, com uma construção de barco de trabalho extradurável e um convés que pode ser configurado de muitas formas. É usada em lazer, em apoio e patrulha, e em serviço comercial. O D600 tem três layouts — Active, Drive e Lux — com escolha de bancos e de posições da consola em cada um. O D950 é o barco maior: um casco de 9,5 m de construção comercial, com deep-V de dois degraus, adaptável para exploração, mergulho, pesca e serviço.",
     },
   },
 ];

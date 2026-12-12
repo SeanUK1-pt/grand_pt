@@ -1843,8 +1843,8 @@ export const models: Model[] = [
     // fullSpecs/features/equipment, rendered as its own section further down
     // the model page (see `hasLayouts` branch in [model]/page.tsx).
     positioning: {
-      en: "The purist's D600 — stripped back to what matters, set up for performance.",
-      pt: "O D600 do purista — reduzido ao essencial, configurado para a performance.",
+      en: "A 6.1 m fast RIB in three layouts — Active, Drive and Lux — on one deep-V hull, with the deck, console and seating configurable.",
+      pt: "Um RIB rápido de 6,1 m em três layouts — Active, Drive e Lux — sobre um único casco deep-V, com convés, consola e bancos configuráveis.",
     },
     image: "/images/boats/d600/hero-gold-coast.jpg",
     gallery: [
@@ -1928,17 +1928,17 @@ export const models: Model[] = [
     ],
     features: [
       {
-        title: { en: "The purist's D600", pt: "O D600 do purista" },
+        title: { en: "Three layouts, one hull", pt: "Três layouts, um casco" },
         description: {
-          en: "Same deep-V hull as the rest of the D600 range, with a layout focused entirely on the driving experience. Helm positioned for visibility and control, deck cleared for movement, nothing added that isn't needed.",
-          pt: "O mesmo casco deep-V do resto da gama D600, com um layout totalmente focado na experiência de condução. Leme posicionado para visibilidade e controlo, convés desimpedido para movimento, nada acrescentado que não seja necessário.",
+          en: "Active, Drive and Lux share the same 6.1 m deep-V hull and differ in seating, console and deck. Active uses suspension sports seats, Drive is the adaptable working layout, and Lux adds sundecks and a leisure finish.",
+          pt: "Active, Drive e Lux partilham o mesmo casco deep-V de 6,1 m e diferem nos bancos, na consola e no convés. O Active usa bancos desportivos com suspensão, o Drive é o layout adaptável de trabalho e o Lux acrescenta solários e um acabamento de lazer.",
         },
       },
       {
-        title: { en: "Practical storage, clean lines", pt: "Arrumo prático, linhas limpas" },
+        title: { en: "Removable sections, custom console positions", pt: "Secções amovíveis, posições de consola à medida" },
         description: {
-          en: "Stowage integrated without cluttering the working deck. The D600 Drive is set up for people who want to go fast and come back with everything they brought.",
-          pt: "Arrumo integrado sem sobrecarregar o convés de trabalho. O D600 Drive está preparado para quem quer ir rápido e regressar com tudo o que trouxe.",
+          en: "Each layout starts from a base configuration. Sections can be removed, the console position can be customised and a choice of seats can be fitted, so the deck is set up for the use the boat is bought for.",
+          pt: "Cada layout parte de uma configuração base. Podem retirar-se secções, personalizar a posição da consola e escolher os bancos, para que o convés fique preparado para a utilização a que o barco se destina.",
         },
       },
       {
@@ -2099,8 +2099,8 @@ export const models: Model[] = [
           { en: "Overpressure valves", pt: "Válvulas de sobrepressão" },
         ],
         positioning: {
-          en: "The purist's D600 — stripped back to what matters, set up for performance.",
-          pt: "O D600 do purista — reduzido ao essencial, configurado para a performance.",
+          en: "The adaptable D600 — a customisable deck, console and seating layout that can be set up for sightseeing, fishing, diving and service use.",
+          pt: "O D600 adaptável — um layout de convés, consola e bancos personalizável, que pode ser preparado para passeios, pesca, mergulho e serviço.",
         },
         fullSpecs: [
           { category: "Dimensions", items: [
@@ -2131,17 +2131,17 @@ export const models: Model[] = [
         ],
         features: [
           {
-            title: { en: "The purist's D600", pt: "O D600 do purista" },
+            title: { en: "Adaptable deck", pt: "Convés adaptável" },
             description: {
-              en: "Same deep-V hull as the rest of the D600 range, with a layout focused entirely on the driving experience. Helm positioned for visibility and control, deck cleared for movement, nothing added that isn't needed.",
-              pt: "O mesmo casco deep-V do resto da gama D600, com um layout totalmente focado na experiência de condução. Leme posicionado para visibilidade e controlo, convés desimpedido para movimento, nada acrescentado que não seja necessário.",
+              en: "The commercial version of the D600. The deck, console and seats can be arranged for the job, with single jockey seats available (up to five) and a choice of console positions.",
+              pt: "A versão comercial do D600. O convés, a consola e os bancos podem ser dispostos conforme o trabalho, com bancos jockey individuais disponíveis (até cinco) e várias posições de consola.",
             },
           },
           {
-            title: { en: "Practical storage, clean lines", pt: "Arrumo prático, linhas limpas" },
+            title: { en: "Sightseeing, fishing, diving, service", pt: "Passeios, pesca, mergulho e serviço" },
             description: {
-              en: "Stowage integrated without cluttering the working deck. The D600 Drive is set up for people who want to go fast and come back with everything they brought.",
-              pt: "Arrumo integrado sem sobrecarregar o convés de trabalho. O D600 Drive está preparado para quem quer ir rápido e regressar com tudo o que trouxe.",
+              en: "Sized for up to 12 people and a 1,100 kg load, in CE design category C. A strong, spacious boat that can be adjusted for sightseeing, fishing, diving and service use.",
+              pt: "Dimensionado para até 12 pessoas e uma carga de 1100 kg, na categoria de projeto CE C. Um barco robusto e espaçoso que pode ser adaptado para passeios, pesca, mergulho e serviço.",
             },
           },
           {
@@ -2321,6 +2321,7 @@ export const models: Model[] = [
       { en: "Double jockey seats with storage, up to 6 pairs - 12 seat places", pt: "Bancos jockey duplos com arrumação, até 6 pares - 12 lugares" },
       { en: "Suspension sports seat, adjustable", pt: "Banco desportivo com suspensão, ajustável" },
       { en: "Professional Ulman Biscaya sports seats", pt: "Bancos desportivos profissionais Ulman Biscaya" },
+      { en: "Twin outboard installation (2 × up to 350 HP)", pt: "Instalação de dois motores de popa (2 × até 350 HP)" },
       { en: "Navigation & waterski mast with handrail", pt: "Mastro de navegação e ski aquático com corrimão" },
       { en: "Rear swimming platforms with ladder and handrail", pt: "Plataformas de banho traseiras com escada e corrimão" },
       { en: "Bow railings, on-bow step platform installation", pt: "Guarda-corpos de proa, instalados na plataforma de proa" },
@@ -2333,8 +2334,8 @@ export const models: Model[] = [
       {
         title: { en: "Commercial-grade offshore hull", pt: "Casco oceânico de grau comercial" },
         description: {
-          en: "The D950 is built to professional specification — payload capacity, build quality, and hull engineering designed for working use, not recreational hours. Used by coast guards, charter operators, and professional marine users across Europe.",
-          pt: "O D950 é construído segundo especificação profissional — capacidade de carga, qualidade de construção e engenharia do casco concebidos para uso profissional, não para horas de lazer. Utilizado por guardas costeiros, operadores de charter e utilizadores profissionais marítimos em toda a Europa.",
+          en: "A 9.5 m hull with a two-stepped deep-V, built to a commercial standard and rated CE design category B. It was first made for the commercial market and tour boating, and can be adjusted for exploring, diving, fishing and service use.",
+          pt: "Um casco de 9,5 m com deep-V de dois degraus, construído segundo um padrão comercial e dimensionado para a categoria de projeto CE B. Foi concebido inicialmente para o mercado comercial e para passeios turísticos, e pode ser adaptado para exploração, mergulho, pesca e serviço.",
         },
       },
       {
@@ -2349,6 +2350,20 @@ export const models: Model[] = [
         description: {
           en: "Higher tubes, greater diameter, and a chamber layout engineered for stability under load and rough-water operation rather than aesthetics. The D950 looks the way it does because it works the way it does.",
           pt: "Tubos mais altos, maior diâmetro e uma disposição de câmaras concebida para estabilidade sob carga e operação em mar agitado, não para estética. O D950 tem o aspeto que tem porque funciona da forma como funciona.",
+        },
+      },
+      {
+        title: { en: "Layouts built around the job", pt: "Layouts concebidos para a tarefa" },
+        description: {
+          en: "The deck is widely customisable. Layouts include tour boating, a large open-deck fishing layout with seating for a group, and a diving layout with benches for equipment and extra ladders.",
+          pt: "O convés é amplamente personalizável. Os layouts incluem passeios turísticos, pesca com um convés aberto e grande e lugares sentados para um grupo, e mergulho com bancos para o equipamento e escadas adicionais.",
+        },
+      },
+      {
+        title: { en: "Single or twin outboards", pt: "Um ou dois motores de popa" },
+        description: {
+          en: "One outboard up to 700 HP, or an optional twin installation of two engines up to 350 HP each. Recommended power is 1 × 500 HP or 2 × 250 HP, with a 30-inch shaft for one engine and 25-inch shafts for two.",
+          pt: "Um motor de popa até 700 HP, ou uma instalação dupla opcional de dois motores até 350 HP cada. A potência recomendada é 1 × 500 HP ou 2 × 250 HP, com pata de 30 polegadas para um motor e de 25 polegadas para dois.",
         },
       },
     ],
