@@ -4,6 +4,7 @@ import { ranges } from "@/data/ranges";
 import { models } from "@/data/models";
 import { variants } from "@/lib/configurator/variants";
 import { SITE_URL } from "@/lib/seo";
+import { PRIVACY_PATH } from "@/lib/privacy";
 
 // Every static path in the site, locale-agnostic — each gets prefixed with
 // /en and /pt below. Keep this in sync with the real route tree by hand;
@@ -27,7 +28,22 @@ const configuratorPaths = variants.map((v) => ({ path: `/configurator/${v.key}/`
 
 const allPaths = [...staticPaths, ...rangePaths, ...modelPaths, ...configuratorPaths];
 
+// The privacy policy has a different path per language, so it can't go through
+// the locale-prefixing below.
+const privacyEntries: MetadataRoute.Sitemap = routing.locales.map((locale) => ({
+  url: `${SITE_URL}/${locale}${PRIVACY_PATH[locale]}`,
+  priority: 0.3,
+  changeFrequency: "yearly" as const,
+  alternates: {
+    languages: Object.fromEntries(routing.locales.map((l) => [l, `${SITE_URL}/${l}${PRIVACY_PATH[l]}`])),
+  },
+}));
+
 export default function sitemap(): MetadataRoute.Sitemap {
+  return [...privacyEntries, ...allPathsEntries()];
+}
+
+function allPathsEntries(): MetadataRoute.Sitemap {
   return allPaths.flatMap(({ path, priority, changeFrequency }) =>
     routing.locales.map((locale) => ({
       url: `${SITE_URL}/${locale}${path === "/" ? "" : path}`,

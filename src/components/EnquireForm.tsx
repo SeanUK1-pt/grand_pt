@@ -9,6 +9,7 @@ import {
   type EnquiryActionState,
 } from "@/lib/actions/submitEnquiry";
 import SpamTraps from "@/components/SpamTraps";
+import PrivacyNotice from "@/components/PrivacyNotice";
 import { boatParams, track } from "@/lib/analytics";
 import { translateColourChoice, translateConfigurator } from "@/data/configurator-i18n";
 
@@ -213,6 +214,7 @@ export default function EnquireForm({
           <div className="mt-2">
             <SubmitButton accent={range} />
           </div>
+          <PrivacyNotice />
         </form>
       </div>
     </div>

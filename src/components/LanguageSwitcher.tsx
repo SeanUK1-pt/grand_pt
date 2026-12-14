@@ -3,6 +3,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
+import { switchPrivacyPath } from "@/lib/privacy";
 
 const label: Record<(typeof routing.locales)[number], string> = {
   en: "EN",
@@ -26,7 +27,7 @@ export default function LanguageSwitcher({ dark = false }: { dark?: boolean }) {
           )}
           <button
             type="button"
-            onClick={() => router.replace(pathname, { locale: l })}
+            onClick={() => router.replace(switchPrivacyPath(pathname, l) ?? pathname, { locale: l })}
             aria-current={l === locale ? "true" : undefined}
             className={
               l === locale

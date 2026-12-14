@@ -1,5 +1,6 @@
 import { Link } from "@/i18n/navigation";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
+import { privacyPath } from "@/lib/privacy";
 import { navLinks } from "@/data/nav-links";
 import CookieSettingsButton from "@/components/CookieSettingsButton";
 
@@ -12,6 +13,7 @@ const companyLinks = navLinks.slice(3);
 export default async function Footer() {
   const t = await getTranslations("nav");
   const tf = await getTranslations("footer");
+  const locale = await getLocale();
 
   return (
     <footer className="bg-ink text-ink-text-muted">
@@ -53,6 +55,8 @@ export default async function Footer() {
         <div className="mt-10 flex flex-col gap-3 border-t border-ink-line pt-6 text-caption sm:flex-row sm:items-center sm:justify-between">
           <p>
             {tf("copyright", { year: new Date().getFullYear() })}
+            {" · "}
+            <Link href={privacyPath(locale)} className="underline hover:text-ink-text">{tf("privacy")}</Link>
             {" · "}
             <CookieSettingsButton />
           </p>

@@ -131,7 +131,8 @@
     "dealerHeading": "Representante",
     "dealerLocation": "Lagos, Portugal",
     "copyright": "© {year} Grand Boats Portugal. Representado pela Algarve Boat Group.",
-    "groupHeading": "Também parte do Algarve Boat Group:"
+    "groupHeading": "Também parte do Algarve Boat Group:",
+    "privacy": "Privacidade"
   },
   "configurator": {
     "eyebrow": "Configurador 3D",
@@ -165,6 +166,9 @@
     "metaIndexTitle": "Configurador 3D de Barcos — RIBs Grand",
     "fullscreen": "Ecrã inteiro",
     "exitFullscreen": "Sair do ecrã inteiro"
+  },
+  "privacyNotice": {
+    "text": "Ao enviar, concorda com a nossa <link>Política de Privacidade</link>."
   },
   "consent": {
     "label": "Preferências de cookies",

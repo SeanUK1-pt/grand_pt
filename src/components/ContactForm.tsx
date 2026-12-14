@@ -4,6 +4,7 @@ import { useActionState, useEffect, useRef } from "react";
 import { useFormStatus } from "react-dom";
 import { useLocale, useTranslations } from "next-intl";
 import SpamTraps from "@/components/SpamTraps";
+import PrivacyNotice from "@/components/PrivacyNotice";
 import { boatParams, track } from "@/lib/analytics";
 import {
   submitContactAction,
@@ -126,6 +127,7 @@ export default function ContactForm() {
           <div className="mt-2">
             <SubmitButton />
           </div>
+          <PrivacyNotice />
         </form>
       </div>
     </div>

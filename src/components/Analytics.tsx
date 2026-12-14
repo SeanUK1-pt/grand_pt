@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import { privacyPath } from "@/lib/privacy";
 import {
   CONSENT_EVENT,
   acceptConsent,
@@ -12,9 +14,6 @@ import {
   track,
 } from "@/lib/analytics";
 
-// The privacy policy lives on algarveboatsales.com for now (this site has no
-// policy page of its own yet).
-const PRIVACY_URL = { en: "https://algarveboatsales.com/privacy-policy", pt: "https://algarveboatsales.com/pt/privacy-policy" };
 
 /**
  * Cookie banner + the document-level click listener for link events.
@@ -67,15 +66,9 @@ export default function Analytics() {
     >
       <p className="text-body-sm leading-relaxed">
         {t("message")}{" "}
-        <a
-          href={locale === "pt" ? PRIVACY_URL.pt : PRIVACY_URL.en}
-          target="_blank"
-          rel="noopener noreferrer"
-          data-no-track
-          className="underline hover:text-ink-text-muted"
-        >
+        <Link href={privacyPath(locale)} data-no-track className="underline hover:text-ink-text-muted">
           {t("privacy")}
-        </a>
+        </Link>
       </p>
       <div className="mt-4 flex gap-3">
         <button
